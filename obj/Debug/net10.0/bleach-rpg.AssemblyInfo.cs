@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bleach-rpg")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+080dfcda025ea6f3eb698b6f8dd1b9b354510be8")]
 [assembly: System.Reflection.AssemblyProductAttribute("bleach-rpg")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bleach-rpg")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
